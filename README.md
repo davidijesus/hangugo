@@ -10,3 +10,7 @@ Serve this folder from any static host, including GitHub Pages. Locally: `python
 - Events, groups and attendance state use fixed demo data; the Seoul Light DDP card links to the city's actual festival listing. No live ingestion. Local browser storage retains the demo selection only.
 
 Design references: [Bumble For Friends Plans](https://bumble.com/bff/join-plans), [Timeleft’s group events](https://timeleft.com/how-it-works/), [Meetup waitlists](https://help.meetup.com/hc/en-us/articles/41229648295181-How-to-Join-an-Event-Waitlist-on-Meetup), and [Hinge prompts](https://help.hinge.co/hc/en-us/articles/36311352171539-How-do-I-edit-my-Prompts).
+
+## Language
+
+Switch between English and Korean in the top bar. Use `?lang=en` or `?lang=ko` to share a specific language. The switch keeps the current plan and the preference is stored in the browser.
